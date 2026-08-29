@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗑️</text></svg>"
+    />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>SmartBin Monitor — IoT Waste Management System</title>
+    <meta
+      name="description"
+      content="Real-time IoT smart waste bin monitoring dashboard for FUTA campus. Track fill levels, lid status, and proximity sensors across all campus locations."
+    />
+    <meta
+      name="keywords"
+      content="Smart, Bin, Monitor, IoT, waste management,monitoring system, fintech, Nigeria"
+    />
+    <meta name="author" content="SmartBin Monitor" />
+    <meta name="theme-color" content="#16a34a" />
+
+    <link rel="canonical" href="https://smartbin_monitor.vercel.app/" />
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta
+      property="og:title"
+      content="SmartBin Monitor — IoT Waste Management"
+    />
+    <meta
+      property="og:description"
+      content="Real-time smart bin monitoring for FUTA campus. Built with React, TypeScript and ESP32 IoT sensors."
+    />
+    <meta
+      property="og:image"
+      content="https://smartbin_monitor.vercel.app/og-image.png"
+    />
+    <meta property="og:url" content="https://smartbin_monitor.vercel.app" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SmartBin Monitor" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="SmartBin Monitor — IoT Waste Management"
+    />
+    <meta
+      name="twitter:description"
+      content="Real-time smart bin monitoring for FUTA campus. Built with React, TypeScript and ESP32 IoT sensors."
+    />
+    <meta
+      name="twitter:image"
+      content="https://smartbin_monitor.vercel.app/og-image.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of wrong theme -->
+    <script>
+      const theme = localStorage.getItem("theme");
+      if (theme === "light") {
+        document.documentElement.classList.remove("dark");
+      } else {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

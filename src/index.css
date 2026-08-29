@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* ── CSS Variables — theme tokens ── */
+:root {
+  /* Light mode — default */
+  --bg-primary:      #f8fafc;
+  --bg-surface:      #ffffff;
+  --bg-card:         #f1f5f9;
+  --bg-input:        #ffffff;
+  --text-primary:    #0f172a;
+  --text-secondary:  #475569;
+  --text-muted:      #94a3b8;
+  --border:          #e2e8f0;
+  --border-strong:   #cbd5e1;
+
+  /* Status colours — same in both modes */
+  --status-normal:      #22c55e;
+  --status-almost-full: #f59e0b;
+  --status-full:        #ef4444;
+
+  /* Accent */
+  --accent:          #22c55e;
+  --accent-dim:      rgba(34, 197, 94, 0.1);
+}
+
+/* Dark mode — applied when .dark on <html> */
+.dark {
+  --bg-primary:      #0f172a;
+  --bg-surface:      #1e293b;
+  --bg-card:         #1e293b;
+  --bg-input:        #0f172a;
+  --text-primary:    #f1f5f9;
+  --text-secondary:  #94a3b8;
+  --text-muted:      #64748b;
+  --border:          #334155;
+  --border-strong:   #475569;
+}
+
+/* ── Base styles ── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color:            var(--text-primary);
+  font-family:      'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Custom scrollbar ── */
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
