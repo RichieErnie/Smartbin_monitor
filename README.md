@@ -6,7 +6,7 @@ The system monitors bin fill levels using ESP32 and HC-SR04 ultrasonic
 sensors, with a professional web dashboard for administrators, collectors,
 and the general public.
 
-🔗 \*\*Live site:(https://smartbinmonitor.vercel.app/)
+🔗 Live site:(https://smartbinmonitor.vercel.app/)
 
 ---
 
@@ -78,9 +78,9 @@ React Web Dashboard
 
 ## Screenshot
 
-![Admin Dashboard](./screenshot/Admin_Dashboard.png)
-![Collector Dashboard)](./screenshot/Collector_Dashboard.png)
-![Public-View Dashboard)](./screenshot/Public_Dashboard.png)
+![Admin Dashboard](./screenshots/Admin_Dashboard.png)
+![Collector Dashboard)](./screenshots/Collector_Dashboard.png)
+![Public-View Dashboard)](./screenshots/Public_Dashboard.png)
 
 ## Tech Stack
 
@@ -176,4 +176,4 @@ Deployed on **Vercel**. Every push to `main` triggers automatic redeploy.
 
 ---
 
-Built with ❤️ in Nigeria by Richard Ogazi · [Porfolio](https://richiernieportfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/richardogazi) · [GitHub](https://github.com/RichieErnie) 
+Built with ❤️ in Nigeria by Richard Ogazi · [Porfolio](https://richiernieportfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/richardogazi) · [GitHub](https://github.com/RichieErnie)
